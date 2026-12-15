@@ -2,7 +2,7 @@
 
 **Kaggle:** zhanslubabieva
 
-**Public nDCG@10:** 0.65208
+**Public nDCG@10:** 0.65549
 
 ## Решение
 
